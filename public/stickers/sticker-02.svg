@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <radialGradient id="chrome2" cx="38%" cy="32%">
+        <stop offset="0%" stop-color="#ffffff"/>
+        <stop offset="40%" stop-color="#cfcfcf"/>
+        <stop offset="80%" stop-color="#7d7d7d"/>
+        <stop offset="100%" stop-color="#444"/>
+      </radialGradient>
+    </defs>
+    <path d="M128,22 C140,22 158,86 178,90 C200,94 232,100 232,110 C232,122 192,150 188,170 C184,196 200,228 188,232 C176,236 144,206 128,206 C112,206 80,236 68,232 C56,228 72,196 68,170 C64,150 24,122 24,110 C24,100 56,94 78,90 C98,86 116,22 128,22 Z" fill="url(#chrome2)" stroke="#3a3a3a" stroke-width="2"/>
+    <ellipse cx="100" cy="80" rx="18" ry="8" fill="#ffffff" opacity="0.7" transform="rotate(-20 100 80)"/>
+  </svg>

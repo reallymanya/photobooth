@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <linearGradient id="amorebg" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#fde6c8"/>
+        <stop offset="100%" stop-color="#f4cda0"/>
+      </linearGradient>
+    </defs>
+    <rect x="40" y="44" width="176" height="168" rx="6" fill="url(#amorebg)" stroke="#8B6F5C" stroke-width="2"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="56" fill="#c92e5c" letter-spacing="2">AMORE</text>
+    <text x="128" y="172" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-weight="500" font-size="38" fill="#a01428">mio</text>
+    <!-- small heart decoration -->
+    <path d="M128,200 C124,194 114,190 114,184 C114,180 118,178 122,180 C124,182 126,184 128,188 C130,184 132,182 134,180 C138,178 142,180 142,184 C142,190 132,194 128,200 Z" fill="#c92e5c"/>
+  </svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <radialGradient id="cherry" cx="32%" cy="30%">
+        <stop offset="0%" stop-color="#ff5566"/>
+        <stop offset="55%" stop-color="#c2222e"/>
+        <stop offset="100%" stop-color="#5e0a12"/>
+      </radialGradient>
+    </defs>
+    <!-- stems -->
+    <path d="M88,180 C84,140 110,90 130,54" fill="none" stroke="#5b3a18" stroke-width="4" stroke-linecap="round"/>
+    <path d="M168,180 C172,140 150,100 130,54" fill="none" stroke="#5b3a18" stroke-width="4" stroke-linecap="round"/>
+    <!-- leaf -->
+    <path d="M130,54 C150,42 178,52 188,76 C172,76 152,72 130,54 Z" fill="#5e8c4a" stroke="#2e4a26" stroke-width="1.5"/>
+    <line x1="148" y1="62" x2="180" y2="74" stroke="#2e4a26" stroke-width="1"/>
+    <!-- left cherry -->
+    <circle cx="88" cy="200" r="38" fill="url(#cherry)" stroke="#3a060e" stroke-width="2"/>
+    <ellipse cx="74" cy="184" rx="12" ry="6" fill="#fff" opacity="0.55" transform="rotate(-25 74 184)"/>
+    <!-- right cherry -->
+    <circle cx="168" cy="200" r="38" fill="url(#cherry)" stroke="#3a060e" stroke-width="2"/>
+    <ellipse cx="154" cy="184" rx="12" ry="6" fill="#fff" opacity="0.55" transform="rotate(-25 154 184)"/>
+  </svg>

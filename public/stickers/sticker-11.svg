@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <radialGradient id="wax" cx="35%" cy="30%">
+        <stop offset="0%" stop-color="#e63946"/>
+        <stop offset="60%" stop-color="#a01428"/>
+        <stop offset="100%" stop-color="#5e0a16"/>
+      </radialGradient>
+    </defs>
+    <!-- irregular wax blob -->
+    <path d="M128,28 C160,30 198,38 212,72 C232,112 220,150 198,180 C184,206 154,222 128,224 C100,222 72,206 60,182 C36,150 22,112 44,72 C58,40 96,30 128,28 Z" fill="url(#wax)" stroke="#3a060e" stroke-width="2"/>
+    <!-- embossed heart -->
+    <path d="M128,178 C112,158 78,140 78,114 C78,98 92,90 106,98 C114,102 121,110 128,120 C135,110 142,102 150,98 C164,90 178,98 178,114 C178,140 144,158 128,178 Z" fill="#7a0c1a" stroke="#3a060e" stroke-width="1.2"/>
+    <ellipse cx="100" cy="106" rx="6" ry="3" fill="#ff8090" opacity="0.5"/>
+    <!-- shine on wax -->
+    <ellipse cx="92" cy="78" rx="22" ry="8" fill="#fff" opacity="0.35" transform="rotate(-30 92 78)"/>
+  </svg>

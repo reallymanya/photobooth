@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <linearGradient id="bw1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ffd6e0"/>
+        <stop offset="100%" stop-color="#e57291"/>
+      </linearGradient>
+    </defs>
+    <!-- left wings -->
+    <path d="M128,128 C90,70 36,76 28,118 C32,148 70,156 128,128 Z" fill="url(#bw1)" stroke="#a8395a" stroke-width="1.5"/>
+    <path d="M128,128 C90,178 40,200 30,166 C36,142 80,140 128,128 Z" fill="url(#bw1)" stroke="#a8395a" stroke-width="1.5"/>
+    <!-- right wings -->
+    <path d="M128,128 C166,70 220,76 228,118 C224,148 186,156 128,128 Z" fill="url(#bw1)" stroke="#a8395a" stroke-width="1.5"/>
+    <path d="M128,128 C166,178 216,200 226,166 C220,142 176,140 128,128 Z" fill="url(#bw1)" stroke="#a8395a" stroke-width="1.5"/>
+    <!-- wing dots -->
+    <g fill="#a8395a" opacity="0.5">
+      <circle cx="68" cy="106" r="4"/>
+      <circle cx="58" cy="160" r="3"/>
+      <circle cx="188" cy="106" r="4"/>
+      <circle cx="198" cy="160" r="3"/>
+    </g>
+    <!-- body -->
+    <ellipse cx="128" cy="128" rx="6" ry="38" fill="#5b1a2a"/>
+    <!-- antennae -->
+    <path d="M128,90 C124,76 116,70 108,72" fill="none" stroke="#5b1a2a" stroke-width="1.5"/>
+    <path d="M128,90 C132,76 140,70 148,72" fill="none" stroke="#5b1a2a" stroke-width="1.5"/>
+    <circle cx="108" cy="72" r="2" fill="#5b1a2a"/>
+    <circle cx="148" cy="72" r="2" fill="#5b1a2a"/>
+  </svg>

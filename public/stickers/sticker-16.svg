@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <linearGradient id="ch3" x1="50%" y1="0%" x2="50%" y2="100%">
+        <stop offset="0%" stop-color="#fff"/>
+        <stop offset="50%" stop-color="#bdbdbd"/>
+        <stop offset="100%" stop-color="#5a5a5a"/>
+      </linearGradient>
+    </defs>
+    <!-- big sparkle -->
+    <path d="M128,38 L138,118 L218,128 L138,138 L128,218 L118,138 L38,128 L118,118 Z" fill="url(#ch3)" stroke="#525252" stroke-width="1.5"/>
+    <!-- small sparkle top-right -->
+    <path d="M210,40 L214,68 L242,72 L214,76 L210,104 L206,76 L178,72 L206,68 Z" fill="url(#ch3)" stroke="#525252" stroke-width="1"/>
+    <!-- small sparkle bottom-left -->
+    <path d="M50,180 L54,204 L78,208 L54,212 L50,236 L46,212 L22,208 L46,204 Z" fill="url(#ch3)" stroke="#525252" stroke-width="1"/>
+  </svg>

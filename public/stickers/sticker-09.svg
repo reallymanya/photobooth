@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <g fill="#a01428">
+      <!-- cupid's bow top lip -->
+      <path d="M36,124 Q56,96 88,108 Q104,76 128,98 Q152,76 168,108 Q200,96 220,124 Q204,134 162,128 Q146,138 128,134 Q110,138 94,128 Q52,134 36,124 Z"/>
+      <!-- bottom lip -->
+      <path d="M40,134 Q70,150 100,162 Q128,176 156,162 Q186,150 216,134 Q210,164 180,188 Q150,212 128,212 Q106,212 76,188 Q46,164 40,134 Z"/>
+    </g>
+    <!-- lipstick texture lines (highlights) -->
+    <g stroke="#fff" stroke-width="1" opacity="0.55" fill="none" stroke-linecap="round">
+      <path d="M62,118 L74,114"/>
+      <path d="M86,108 L94,108"/>
+      <path d="M108,100 L116,104"/>
+      <path d="M138,104 L146,100"/>
+      <path d="M158,108 L166,108"/>
+      <path d="M180,114 L194,118"/>
+      <path d="M70,150 L84,156"/>
+      <path d="M100,162 L114,168"/>
+      <path d="M140,168 L156,162"/>
+      <path d="M170,156 L186,150"/>
+    </g>
+    <!-- subtle smudge edges -->
+    <path d="M30,128 Q34,140 42,138" fill="#a01428" opacity="0.5"/>
+    <path d="M226,128 Q220,140 212,138" fill="#a01428" opacity="0.5"/>
+  </svg>

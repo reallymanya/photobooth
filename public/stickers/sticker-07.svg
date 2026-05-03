@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <linearGradient id="rb" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#e63946"/>
+        <stop offset="100%" stop-color="#8a0e22"/>
+      </linearGradient>
+    </defs>
+    <g>
+      <!-- left loop -->
+      <path d="M128,128 C90,80 30,84 38,128 C30,172 90,176 128,128 Z" fill="url(#rb)" stroke="#3a060e" stroke-width="2"/>
+      <!-- right loop -->
+      <path d="M128,128 C166,80 226,84 218,128 C226,172 166,176 128,128 Z" fill="url(#rb)" stroke="#3a060e" stroke-width="2"/>
+      <!-- center knot -->
+      <ellipse cx="128" cy="128" rx="22" ry="26" fill="url(#rb)" stroke="#3a060e" stroke-width="2"/>
+      <!-- ribbon tails -->
+      <path d="M118,148 L98,212 L122,206 L128,160 Z" fill="url(#rb)" stroke="#3a060e" stroke-width="2"/>
+      <path d="M138,148 L158,212 L134,206 L128,160 Z" fill="url(#rb)" stroke="#3a060e" stroke-width="2"/>
+      <!-- highlights -->
+      <ellipse cx="78" cy="110" rx="14" ry="6" fill="#fff" opacity="0.4"/>
+      <ellipse cx="178" cy="110" rx="14" ry="6" fill="#fff" opacity="0.4"/>
+    </g>
+  </svg>

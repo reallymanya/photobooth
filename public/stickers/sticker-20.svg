@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+    <defs>
+      <linearGradient id="rib" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#e63946"/>
+        <stop offset="100%" stop-color="#8a0e22"/>
+      </linearGradient>
+    </defs>
+    <!-- ribbon body -->
+    <path d="M28,108 L228,108 L218,128 L228,148 L28,148 L38,128 Z" fill="url(#rib)" stroke="#3a060e" stroke-width="2"/>
+    <!-- left swallowtail -->
+    <path d="M28,98 L8,108 L20,128 L8,148 L28,158 L38,148 L28,128 L38,108 Z" fill="#7a0c20" stroke="#3a060e" stroke-width="2"/>
+    <!-- right swallowtail -->
+    <path d="M228,98 L248,108 L236,128 L248,148 L228,158 L218,148 L228,128 L218,108 Z" fill="#7a0c20" stroke="#3a060e" stroke-width="2"/>
+    <!-- text -->
+    <text x="128" y="138" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-weight="700" font-size="32" fill="#fef3e2" letter-spacing="2">love</text>
+    <!-- highlight -->
+    <rect x="40" y="113" width="180" height="3" fill="#fff" opacity="0.4"/>
+  </svg>
