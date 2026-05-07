@@ -1,6 +1,7 @@
 import { useEffect, useReducer, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import type Konva from 'konva'
+import { Analytics } from '@vercel/analytics/react'
 import { Background } from './components/Background'
 import { MusicToggle } from './components/MusicToggle'
 import { ThemeToggle } from './components/ThemeToggle'
@@ -215,6 +216,7 @@ export default function App() {
     <ThemeProvider>
       <AudioProvider>
         <Inner />
+        <Analytics />
       </AudioProvider>
     </ThemeProvider>
   )
